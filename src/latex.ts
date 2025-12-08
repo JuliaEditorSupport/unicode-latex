@@ -552,7 +552,7 @@ export const latexSymbols = {
     '\\glst': 'ʔ',
     '\\gneq': '⪈',
     '\\gtcc': '⪧',
-    '\\hbar': 'ħ',
+    '\\hbar': 'ℏ',
     '\\iint': '∬',
     '\\intx': '⨘',
     '\\invv': 'ʌ',
