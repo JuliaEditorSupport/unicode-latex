@@ -51,13 +51,18 @@
     }
   },
   "scripts": {
+    "package": "vsce package",
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./"
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && mocha './out/tests/**/*.js'"
   },
   "devDependencies": {
+    "@types/mocha": "^10.0.10",
     "@types/node": "^18.11.0",
     "@types/vscode": "^1.74.0",
+    "@vscode/vsce": "^3.9.1",
+    "mocha": "^10.8.2",
     "typescript": "^4.9.0"
   }
 }
